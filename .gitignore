@@ -4,3 +4,4 @@ __pycache__/
 .vscode/
 .cursorindexingignore
 .specstory/
+test_run.py
