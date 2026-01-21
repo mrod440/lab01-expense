@@ -7,7 +7,7 @@ will be used by a mobile application and a web browser later on.
 
 ## Data Structure
 An expense item is a dictionary with:
-- ID (string): UUID identifier, auto-generated and unique per expense.
+- ID (integer): Unique identifier, auto-generated per expense.
 - amount (float): Cost of the expense.
 - category (string): Category of the expense (e.g., "Food", "Utilities").
 - date (string): Expense date formatted as `yyyy-mm-dd`.

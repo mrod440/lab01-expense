@@ -5,10 +5,10 @@ This module stores expenses in a module-level list and provides functions to
 add expenses, filter them by category, and calculate the total amount.
 """
 
-from uuid import uuid4
-
 # Module-level list that persists across function calls.
 expenses = []
+# Counter for generating unique expense IDs.
+_next_id = 1
 
 
 def add_expense(amount, category, date):
@@ -17,7 +17,9 @@ def add_expense(amount, category, date):
 
     Returns the created expense dictionary (including the generated ID).
     """
-    expense_id = str(uuid4())
+    global _next_id
+    expense_id = _next_id
+    _next_id += 1
 
     expense = {
         "id": expense_id,
